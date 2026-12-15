@@ -170,3 +170,11 @@ Read each row from left to right, starting with the top row. Cyan marks 1–3 co
 - [Project README](templates/project.md) covers setup, architecture and reproducible results.
 - [Model card](templates/model.md) records training data, evaluation and limitations.
 - [Agent workflow](templates/agent.md) documents tool permissions, handoffs and recovery.
+
+## Connect with me
+
+<p align="center">
+  <a href="mailto:maht.ai.engineer@gmail.com"><img src="assets/Gmail.gif" width="268" alt="Gmail — maht.ai.engineer@gmail.com"></a>
+  <a href="https://wa.me/967772893440"><img src="assets/WhatsApp.gif" width="268" alt="WhatsApp — +967 772 893 440"></a>
+  <a href="https://t.me/Eng_MAHT"><img src="assets/Telegram.gif" width="268" alt="Telegram — @Eng_MAHT"></a>
+</p>
