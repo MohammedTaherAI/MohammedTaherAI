@@ -88,9 +88,9 @@
 <rect  x="736" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
 <rect  x="756" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
 <rect  x="776" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
-<rect  x="796" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
-<rect class="live" x="816" y="164" width="15" height="20" rx="4" fill="#40e4fd"/>
-<rect class="live" x="836" y="164" width="15" height="20" rx="4" fill="#a482ff"/>
+<rect class="live" x="796" y="164" width="15" height="20" rx="4" fill="#40e4fd"/>
+<rect class="live" x="816" y="164" width="15" height="20" rx="4" fill="#a482ff"/>
+<rect  x="836" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
 <rect  x="856" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
-<text x="36" y="240" font-size="25">24 Sep 2026 – 16 Dec 2026</text>
+<text x="36" y="240" font-size="25">25 Sep 2026 – 17 Dec 2026</text>
 <text x="864" y="240" text-anchor="end" font-size="24">1 cell = 1 day</text></svg>
