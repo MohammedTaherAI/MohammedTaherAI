@@ -81,9 +81,9 @@
 <rect  x="596" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
 <rect  x="616" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
 <rect  x="636" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
-<rect  x="656" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
-<rect class="live" x="676" y="164" width="15" height="20" rx="4" fill="#40e4fd"/>
-<rect class="live" x="696" y="164" width="15" height="20" rx="4" fill="#a482ff"/>
+<rect class="live" x="656" y="164" width="15" height="20" rx="4" fill="#40e4fd"/>
+<rect class="live" x="676" y="164" width="15" height="20" rx="4" fill="#a482ff"/>
+<rect  x="696" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
 <rect  x="716" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
 <rect  x="736" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
 <rect  x="756" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
@@ -92,5 +92,5 @@
 <rect  x="816" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
 <rect  x="836" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
 <rect  x="856" y="164" width="15" height="20" rx="4" fill="#1b2c49"/>
-<text x="36" y="240" font-size="25">01 Oct 2026 – 23 Dec 2026</text>
+<text x="36" y="240" font-size="25">02 Oct 2026 – 24 Dec 2026</text>
 <text x="864" y="240" text-anchor="end" font-size="24">1 cell = 1 day</text></svg>
